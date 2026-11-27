@@ -29,7 +29,7 @@ export class ProductoApi {
 
   // Después de desplegar, reemplazar por la URL pública de Render:
   // 'https://NOMBRE-DEL-SERVICIO.onrender.com/api/productos'
-  private readonly url = 'http://localhost:3000/api/productos';
+  private readonly url = 'https://inventario-we-movil.onrender.com/api/productos';
 
   // GET: Obtener todos los productos
   listar() {
